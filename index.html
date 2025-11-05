@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Suporte Técnico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Dashboard de Indicadores de Suporte Técnico</h1>
+    </header>
+    <section class="filter-bar">
+        <label for="start-date">Data Inicial:</label>
+        <input type="date" id="start-date">
+        <label for="end-date">Data Final:</label>
+        <input type="date" id="end-date">
+        <button id="apply-filter">Aplicar Filtro</button>
+    </section>
+    <main>
+        <section class="kpi-grid">
+            <div class="kpi-card" id="total-chamados">
+                <h2>Total de Chamados</h2>
+                <p class="value" id="total-chamados-value">...</p>
+            </div>
+            <div class="kpi-card" id="chamados-abertos">
+                <h2>Chamados Abertos</h2>
+                <p class="value" id="chamados-abertos-value">...</p>
+            </div>
+            <div class="kpi-card" id="chamados-encerrados">
+                <h2>Chamados Encerrados</h2>
+                <p class="value" id="chamados-encerrados-value">...</p>
+            </div>
+            <div class="kpi-card" id="tmr">
+                <h2>Tempo Médio de Resolução</h2>
+                <p class="value" id="tmr-value">...</p>
+            </div>
+            <div class="kpi-card" id="satisfacao">
+                <h2>Satisfação do Cliente (Média)</h2>
+                <p class="value" id="satisfacao-value">...</p>
+            </div>
+        </section>
+
+        <section class="charts-grid">
+            <div class="chart-card" id="tecnico-produtivo">
+                <h2>Técnico Mais Produtivo</h2>
+                <p class="detail" id="tecnico-produtivo-nome">...</p>
+                <p class="detail" id="tecnico-produtivo-chamados">...</p>
+            </div>
+            <div class="chart-card" id="categorias-recorrentes">
+                <h2>Categorias Mais Recorrentes</h2>
+                <ul id="categorias-list">
+                    <li>...</li>
+                </ul>
+            </div>
+            <div class="chart-card" id="satisfacao-detalhe">
+                <h2>Detalhe da Satisfação</h2>
+                <ul id="satisfacao-list">
+                    <li>...</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; Dashboard de Suporte Técnico</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
